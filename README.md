@@ -4,9 +4,9 @@ Can't decide where to go? Shake the beer bottle until it explodes, and it tells 
 
 | Set your range | Shake | Boom | Go |
 |---|---|---|---|
-| ![Start screen with location, range and time](docs/start.png) | ![Foam rising in the bottle](docs/shaking.png) | ![The bottle exploding](docs/boom.png) | ![A beer mat with the chosen pub](docs/answer.png) |
+| ![Start screen with location, range and time](docs/start.png) | ![Foam rising in the bottle](docs/shaking.png) | ![The bottle exploding](docs/boom.png) | ![A beer mat with the chosen pub](docs/beer-mat.png) |
 
-<img src="docs/answer.png" alt="The answer on a beer mat" width="800">
+<img src="docs/beer-mat.png" alt="The answer on a beer mat" width="800">
 
 ## Run it
 
