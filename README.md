@@ -18,6 +18,15 @@ go run .
 
 Open <http://localhost:8080>, enter a city or address, set the range in km, and drag the bottle around. There is a button if you'd rather have it shaken for you.
 
+To build a binary instead:
+
+```sh
+go build -o magic_pub_ball .
+./magic_pub_ball
+```
+
+The web files are embedded, so you can move the binary anywhere. Press Ctrl+C to stop it.
+
 | Variable | Default | |
 |---|---|---|
 | `GOOGLE_MAPS_API_KEY` | none | Use Google Maps instead of OpenStreetMap. |
